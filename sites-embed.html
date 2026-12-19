@@ -61,9 +61,6 @@ const parts=[
 (async()=>{
  const bin=Uint8Array.from(atob(parts.join("")),c=>c.charCodeAt(0));
  const text=await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
- const f=document.createElement("iframe");
- f.setAttribute("allow","camera; microphone; display-capture; autoplay; fullscreen; picture-in-picture; speaker-selection; clipboard-read; clipboard-write");
- f.srcdoc=text;
- document.body.replaceChildren(f);
+ document.open();document.write(text);document.close();
 })();
 </script></body></html>
