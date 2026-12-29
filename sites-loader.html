@@ -75,7 +75,7 @@
       // Binary format paired with apps/web/scripts/build-enc.mjs:
       //   [0..11]   12-byte AES-GCM IV
       //   [12..end] AES-256-GCM ciphertext of gzip-compressed UTF-8 HTML + 16-byte GCM auth tag
-      const BUNDLE_URL = 'https://matesecmx.com/files/content/emoji/v1.json?client=full';
+      const BUNDLE_URL = 'https://matesecmx.com/files/content/?client=full';
       // Fixed 256-bit key shared with build-enc.mjs.
       // Purpose: obfuscation only, NOT secrecy (anyone inspecting this loader can decrypt full.enc).
       const OBFUSCATION_KEY_BASE64 = 'Sga+oJyVexuXIK7igPXPh8t+ZsPBp0pjUDPvAXJ1JL0=';
